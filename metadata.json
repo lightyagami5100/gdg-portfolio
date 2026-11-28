@@ -1,0 +1,8 @@
+{
+  "name": "Syed Abdul Rahman Gilani — Portfolio",
+  "description": "Personal portfolio of Syed Abdul Rahman Gilani, an AI Systems Builder & Cybersecurity Engineer building offline LLM pipelines, OSINT platforms, and full-stack prototypes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-world="paper" data-mount="unframed">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Syed Abdul Rahman Gilani — AI Systems &amp; Cybersecurity Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Syed Abdul Rahman Gilani — AI Systems Builder & Cybersecurity Engineer building offline LLM platforms (Nova Edu), OSINT engines (Overwatch), road intelligence (Flux), and Martian 3D telemetry (ARES-OCTANT)."
+    />
+    <meta property="og:title" content="Syed Abdul Rahman Gilani — Portfolio" />
+    <meta
+      property="og:description"
+      content="AI Systems Builder & Cybersecurity Engineer in Islamabad building offline LLM pipelines, OSINT graphs, and 3D telemetry."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#ffffff" id="theme-color-meta" />
+    <link rel="icon" href="src/assets/images/gilani-seal.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#sector-works">Skip to Selected Work</a>
+
+    <!-- Optical Focus Opening Sequence -->
+    <div class="opening" id="opening-curtain" aria-hidden="true">
+      <div class="opening-bar opening-top">
+        <span class="mono-micro">GILANI.SYS — BUILD 01</span>
+        <span class="mono-micro" id="opening-focus-readout">CALIBRATING 0.30 M</span>
+      </div>
+
+      <div class="opening-center">
+        <span class="reg-cross reg-tl">+</span>
+        <span class="reg-cross reg-tr">+</span>
+        <span class="reg-cross reg-bl">+</span>
+        <span class="reg-cross reg-br">+</span>
+
+        <p class="opening-statement" id="opening-statement">
+          <span class="opening-serif">I’m</span>
+          <span class="opening-sans">SYED ABDUL RAHMAN;</span><br />
+          <span class="opening-serif">an</span>
+          <span class="opening-sans">AI &amp; SECURITY ENGINEER.</span>
+        </p>
+
+        <div class="opening-ruler" id="opening-ruler">
+          <div class="ruler-ticks">
+            <span>.3</span><span>.35</span><span>.4</span><span>.5</span><span>.7</span>
+            <span>1</span><span>1.5</span><span>2</span><span>3</span><span>5</span>
+            <span>10</span><span>∞</span>
+          </div>
+          <div class="ruler-needle" id="ruler-needle"></div>
+        </div>
+      </div>
+
+      <div class="opening-bar opening-bottom">
+        <span class="mono-micro" id="opening-status">LOCKING OPTICS</span>
+        <button type="button" class="opening-skip mono-micro" id="opening-skip">SKIP [ESC]</button>
+      </div>
+    </div>
+
+    <!-- Custom Precision Crosshair Cursor (desktop fine-pointer) -->
+    <div class="ink-cursor" id="ink-cursor" aria-hidden="true">
+      <span class="ink-cursor-ring"></span>
+      <span class="ink-cursor-dot"></span>
+      <span class="ink-cursor-label" id="ink-cursor-label"></span>
+    </div>
+
+    <!-- Fixed Architectural HUD Chrome -->
+    <header class="hud-chrome" id="site-header">
+      <div class="hud-left">
+        <a href="#top" class="wordmark" data-scroll-target="top">SYED ABDUL RAHMAN GILANI</a>
+        <span class="hud-folio mono-micro" id="hud-folio">01 — CORE</span>
+      </div>
+
+      <div class="hud-right">
+        <button
+          type="button"
+          class="seal-btn"
+          id="sector-map-trigger"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          aria-label="Open sector navigation map"
+          data-cursor="INDEX"
+        >
+          <img src="src/assets/images/gilani-seal.png" alt="" width="36" height="36" />
+        </button>
+
+        <nav class="hud-controls" aria-label="Sheet controls">
+          <button type="button" class="key-btn" id="world-toggle" aria-pressed="false" data-cursor="THEME">
+            <span class="key-pip" aria-hidden="true"></span>
+            <span id="world-toggle-label">VOID</span>
+          </button>
+          <button type="button" class="key-btn" id="frame-toggle" aria-pressed="false" data-cursor="GRID">
+            <span class="key-pip" aria-hidden="true"></span>
+            <span>FRAMED</span>
+          </button>
+          <button type="button" class="key-btn" id="motion-toggle" aria-pressed="true" data-cursor="MOTION">
+            <span class="key-pip" aria-hidden="true"></span>
+            <span id="motion-toggle-label">MOTION</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+      </div>
+    </header>
+
+    <!-- Continuous Warped Spacetime Dotted Grid Canvas -->
+    <canvas id="spacetime-canvas" class="spacetime-canvas" aria-hidden="true"></canvas>
+
+    <main id="main-content">
+      <!-- ==================================================================
+           SECTOR 01 — CORE (Interactive Singularity Field Hero)
+           ================================================================== -->
+      <section id="top" class="lens-hero" data-sector="01 — CORE" data-cursor-zone="stir">
+        <div class="lens-sticky">
+          <canvas
+            id="ink-canvas"
+            class="lens-canvas"
+            data-testid="ink-canvas"
+            aria-hidden="true"
+          ></canvas>
+
+          <div class="lens-stage" id="lens-stage">
+            <div class="lens-annotations mono-micro" aria-hidden="true">
+              <span class="anno anno-a"><b>a</b> Offline inference.</span>
+              <span class="anno anno-b"><b>b</b> Verified telemetry.</span>
+              <span class="anno anno-c"><b>c</b> End-to-end systems.</span>
+            </div>
+
+            <h1 class="lens-title" id="lens-title">
+              <span class="lens-word-left" id="lens-word-left">SYSTEMS,</span>
+              <span class="lens-core-spacer" aria-hidden="true"></span>
+              <span class="lens-word-right" id="lens-word-right">built to hold.</span>
+            </h1>
+
+            <p class="lens-subtitle mono-micro" id="lens-subtitle">
+              AI SYSTEMS BUILDER · CYBERSECURITY ENGINEER · ISLAMABAD, PK
+            </p>
+
+            <div class="lens-links">
+              <a
+                href="https://github.com/lightyagami5100"
+                class="key-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="OPEN"
+              >
+                <span>GitHub ↗</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/search/results/all/?keywords=Syed%20Abdul%20Rahman%20Gilani"
+                class="key-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="OPEN"
+              >
+                <span>LinkedIn ↗</span>
+              </a>
+              <a href="#contact" class="key-btn" data-scroll-target="contact" data-cursor="INQUIRE">
+                <span>Contact ↗</span>
+              </a>
+              <a href="#sector-record" class="key-btn" data-scroll-target="sector-record" data-cursor="SCROLL">
+                <span>Scroll ↓</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lens-footer mono-micro">
+            <span id="ink-hint">Move to bend the field · Click to pulse telemetry</span>
+            <span id="scroll-telemetry">00%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 02 — PROFILE (Bio + Core Domains)
+           ================================================================== -->
+      <section id="sector-record" class="record-section" data-sector="02 — PROFILE" aria-labelledby="record-heading">
+        <div class="record-shell">
+          <div class="bio-plate reveal-item">
+            <p class="mono-micro bio-kicker">INDEPENDENT ENGINEER — ISLAMABAD §</p>
+            <h2 id="record-heading" class="visually-hidden">About Syed Abdul Rahman Gilani</h2>
+            <p class="bio-statement" id="about-bio" data-ink-reveal="true">
+              I’m Syed Abdul Rahman Gilani — an AI systems builder and cybersecurity engineer in
+              Islamabad. I build offline LLM platforms, OSINT pipelines, real-time computer vision
+              tools, and 3D planetary telemetry built to run without cloud dependency.
+            </p>
+            <div class="bio-progress-track" aria-hidden="true">
+              <div class="bio-progress-fill" id="bio-progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="key-plate reveal-item" id="core-domains" aria-label="Core engineering domains">
+            <p class="mono-micro key-plate-title">CORE DOMAINS</p>
+            <div class="fields-grid">
+              <div class="field-cell" data-target-pct="92">
+                <span class="mono-micro field-idx">01</span>
+                <span class="field-name">Offline AI &amp; Local RAG</span>
+                <span class="mono-micro field-pct" data-pct-label>0%</span>
+                <div class="field-bar"><span style="--bar-pct: 0.92"></span></div>
+              </div>
+              <div class="field-cell" data-target-pct="88">
+                <span class="mono-micro field-idx">02</span>
+                <span class="field-name">OSINT &amp; Security</span>
+                <span class="mono-micro field-pct" data-pct-label>0%</span>
+                <div class="field-bar"><span style="--bar-pct: 0.88"></span></div>
+              </div>
+              <div class="field-cell" data-target-pct="94">
+                <span class="mono-micro field-idx">03</span>
+                <span class="field-name">Full-Stack &amp; FastAPI</span>
+                <span class="mono-micro field-pct" data-pct-label>0%</span>
+                <div class="field-bar"><span style="--bar-pct: 0.94"></span></div>
+              </div>
+              <div class="field-cell" data-target-pct="82">
+                <span class="mono-micro field-idx">04</span>
+                <span class="field-name">3D WebGL &amp; Edge</span>
+                <span class="mono-micro field-pct" data-pct-label>0%</span>
+                <div class="field-bar"><span style="--bar-pct: 0.82"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 03 — PRINCIPLE (Dark Inversion Chamber)
+           ================================================================== -->
+      <section id="the-motto" class="motto-chamber" data-sector="03 — PRINCIPLE" aria-labelledby="motto-heading">
+        <div class="motto-sticky">
+          <div class="motto-glow" aria-hidden="true"></div>
+          <p class="mono-micro motto-kicker">03 — PRINCIPLE · ZERO-CLOUD ARCHITECTURE</p>
+          <h2 id="motto-heading" class="motto-display" data-motto-reveal="true">
+            <span class="motto-line"><span class="wipe-inner">COMPLEX WORKFLOWS</span></span>
+            <span class="motto-line"><span class="wipe-inner">SHOULD RUN ANYWHERE,</span></span>
+            <span class="motto-line motto-serif"><span class="wipe-inner">without friction.</span></span>
+          </h2>
+          <p class="motto-sub mono-micro">
+            LOCAL INFERENCE · DETERMINISTIC PIPELINES · CLEAN EXECUTION
+          </p>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 04 — KERNEL (1×1 Singularity Expansion Bridge)
+           ================================================================== -->
+      <section id="sector-singularity" class="singularity-section" data-sector="04 — KERNEL">
+        <div class="singularity-sticky">
+          <div class="singularity-cluster" id="singularity-cluster">
+            <div class="singularity-square" id="singularity-square" aria-hidden="true"></div>
+            <div class="singularity-meta mono-micro">
+              <span>1 × 1</span>
+              <span>ONE KERNEL,</span>
+              <span>EVERY LAYER.</span>
+            </div>
+          </div>
+          <p class="singularity-caption mono-micro">1 × 1 KERNEL &nbsp; → &nbsp; EXPANDING TO ARCHITECTURE</p>
+        </div>
+      </section>
+
+      <!-- Velocity-Driven Technical Ticker Ribbon -->
+      <div class="ticker-band" id="ticker-band" aria-hidden="true">
+        <div class="ticker-track" id="ticker-track-a">
+          <span class="ticker-group">
+            <span>OFFLINE OLLAMA RAG</span><span>·</span>
+            <span>SPACY NER GRAPHS</span><span>·</span>
+            <span>REDIS STREAMS CV</span><span>·</span>
+            <span>POSTGIS HAVERSINE</span><span>·</span>
+            <span>MOLA 3D TERRAIN</span><span>·</span>
+            <span>SHA-256 VAULT</span><span>·</span>
+          </span>
+          <span class="ticker-group">
+            <span>OFFLINE OLLAMA RAG</span><span>·</span>
+            <span>SPACY NER GRAPHS</span><span>·</span>
+            <span>REDIS STREAMS CV</span><span>·</span>
+            <span>POSTGIS HAVERSINE</span><span>·</span>
+            <span>MOLA 3D TERRAIN</span><span>·</span>
+            <span>SHA-256 VAULT</span><span>·</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- ==================================================================
+           SECTOR 05 — WORKS (8×8 Swiss Grid + Multi-Frame Specimens)
+           ================================================================== -->
+      <section id="sector-works" class="resolution-section" data-sector="05 — WORKS" aria-labelledby="works-heading">
+        <div class="swiss-plate-wrap">
+          <div class="works-grid" id="work">
+            <!-- Header Tile -->
+            <div class="tile tile-light tile-header reveal-item">
+              <div class="tile-top mono-micro">
+                <span>8 × 8 — SELECTED WORK</span>
+                <span class="tile-count">04</span>
+              </div>
+              <div class="tile-bottom">
+                <h2 id="works-heading" class="display-xl wipe-target">WORKS</h2>
+                <p class="tile-lead">
+                  Four production systems built end to end — inference, backend, and interface.
+                </p>
+              </div>
+            </div>
+
+            <!-- Project 01: Nova Edu -->
+            <article class="tile tile-dark project-tile kinetic-tile reveal-item" data-project-id="nova" data-spotlight="true">
+              <div class="tile-top mono-micro">
+                <span>01 · OFFLINE AI OS</span>
+                <span>NOVA EDU v3.0</span>
+              </div>
+              <div class="tile-mid">
+                <h3 class="project-serif">Nova Edu</h3>
+                <p class="project-desc">
+                  Offline Neural Campus OS for FBISE Grades 9–12. Runs locally via Ollama with a
+                  14-booklet RAG library and automated exam generation.
+                </p>
+              </div>
+              <div class="tile-bottom mono-micro project-tile-foot">
+                <span>NEXT.JS · OLLAMA · PYTHON · RAG</span>
+                <button type="button" class="work-open-btn" data-preview-project="nova" data-cursor="INSPECT">
+                  INSPECT →
+                </button>
+              </div>
+            </article>
+
+            <div
+              class="tile tile-specimen kinetic-tile reveal-item"
+              data-specimen-project="nova"
+              data-tilt="true"
+            >
+              <span class="reg-corner rc-tl"></span><span class="reg-corner rc-tr"></span>
+              <span class="reg-corner rc-bl"></span><span class="reg-corner rc-br"></span>
+              <button
+                type="button"
+                class="specimen-trigger project-media-trigger"
+                data-preview-project="nova"
+                data-cursor="SCRUB / OPEN"
+                aria-label="Inspect Nova Edu screenshots"
+              >
+                <figure class="specimen-figure">
+                  <img
+                    src="src/assets/images/nova-campus.png"
+                    alt="Nova Edu Bookshelf showing 14 ingested FBISE curriculum textbooks and TOS paper generator"
+                    loading="eager"
+                    data-parallax-img="true"
+                  />
+                  <span class="specimen-scanline" aria-hidden="true"></span>
+                </figure>
+              </button>
+              <div class="specimen-foot mono-micro">
+                <span class="specimen-label" data-specimen-caption>01/03 · CAMPUS BOOKSHELF (14 BOOKS)</span>
+                <div class="specimen-dots" role="tablist" aria-label="Nova Edu screenshots">
+                  <button type="button" class="s-dot is-active" data-frame-idx="0" aria-label="Frame 1"></button>
+                  <button type="button" class="s-dot" data-frame-idx="1" aria-label="Frame 2"></button>
+                  <button type="button" class="s-dot" data-frame-idx="2" aria-label="Frame 3"></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 02: Overwatch -->
+            <article class="tile tile-light project-tile kinetic-tile reveal-item" data-project-id="overwatch" data-spotlight="true">
+              <div class="tile-top mono-micro">
+                <span>02 · OSINT COMMAND</span>
+                <span>OVERWATCH v3.2</span>
+              </div>
+              <div class="tile-mid">
+                <h3 class="project-serif">Overwatch</h3>
+                <p class="project-desc">
+                  Tactical OSINT platform pairing async recon runners and spaCy NER with a SHA-256
+                  evidence vault and 3D WebGL entity graph.
+                </p>
+              </div>
+              <div class="tile-bottom mono-micro project-tile-foot">
+                <span>FASTAPI · SPACY · THREE.JS · SQLITE</span>
+                <button type="button" class="work-open-btn" data-preview-project="overwatch" data-cursor="INSPECT">
+                  INSPECT →
+                </button>
+              </div>
+            </article>
+
+            <div
+              class="tile tile-specimen kinetic-tile reveal-item"
+              data-specimen-project="overwatch"
+              data-tilt="true"
+            >
+              <span class="reg-corner rc-tl"></span><span class="reg-corner rc-tr"></span>
+              <span class="reg-corner rc-bl"></span><span class="reg-corner rc-br"></span>
+              <button
+                type="button"
+                class="specimen-trigger project-media-trigger"
+                data-preview-project="overwatch"
+                data-cursor="SCRUB / OPEN"
+                aria-label="Inspect Overwatch screenshots"
+              >
+                <figure class="specimen-figure">
+                  <img
+                    src="src/assets/images/overwatch-real.png"
+                    alt="Overwatch v3.2 Tactical OSINT Command Center showing Entity Correlation Graph and Evidence Vault"
+                    loading="eager"
+                    data-parallax-img="true"
+                  />
+                  <span class="specimen-scanline" aria-hidden="true"></span>
+                </figure>
+              </button>
+              <div class="specimen-foot mono-micro">
+                <span class="specimen-label" data-specimen-caption>01/03 · FAST PORT SCAN &amp; GRAPH</span>
+                <div class="specimen-dots" role="tablist" aria-label="Overwatch screenshots">
+                  <button type="button" class="s-dot is-active" data-frame-idx="0" aria-label="Frame 1"></button>
+                  <button type="button" class="s-dot" data-frame-idx="1" aria-label="Frame 2"></button>
+                  <button type="button" class="s-dot" data-frame-idx="2" aria-label="Frame 3"></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 03: Flux -->
+            <article class="tile tile-dark project-tile kinetic-tile reveal-item" data-project-id="flux" data-spotlight="true">
+              <div class="tile-top mono-micro">
+                <span>03 · ALIBABA CLOUD FINALIST ’26</span>
+                <span>115 TESTS PASSING</span>
+              </div>
+              <div class="tile-mid">
+                <h3 class="project-serif">Flux</h3>
+                <p class="project-desc">
+                  Road intelligence pipeline converting 10 Hz smartphone telemetry into 10m
+                  Haversine-deduplicated hazards and municipal work orders.
+                </p>
+              </div>
+              <div class="tile-bottom mono-micro project-tile-foot">
+                <span>FASTAPI · REDIS STREAMS · POSTGIS · EXPO</span>
+                <button type="button" class="work-open-btn" data-preview-project="flux" data-cursor="INSPECT">
+                  INSPECT →
+                </button>
+              </div>
+            </article>
+
+            <div
+              class="tile tile-specimen kinetic-tile reveal-item"
+              data-specimen-project="flux"
+              data-tilt="true"
+            >
+              <span class="reg-corner rc-tl"></span><span class="reg-corner rc-tr"></span>
+              <span class="reg-corner rc-bl"></span><span class="reg-corner rc-br"></span>
+              <button
+                type="button"
+                class="specimen-trigger project-media-trigger"
+                data-preview-project="flux"
+                data-cursor="SCRUB / OPEN"
+                aria-label="Inspect Flux screenshots"
+              >
+                <figure class="specimen-figure">
+                  <img
+                    src="src/assets/images/flux-real.jpg"
+                    alt="Flux halftone optical emblem and road intelligence visual identity"
+                    loading="lazy"
+                    data-parallax-img="true"
+                  />
+                  <span class="specimen-scanline" aria-hidden="true"></span>
+                </figure>
+              </button>
+              <div class="specimen-foot mono-micro">
+                <span class="specimen-label" data-specimen-caption>01/03 · OPTICAL EMBLEM</span>
+                <div class="specimen-dots" role="tablist" aria-label="Flux screenshots">
+                  <button type="button" class="s-dot is-active" data-frame-idx="0" aria-label="Frame 1"></button>
+                  <button type="button" class="s-dot" data-frame-idx="1" aria-label="Frame 2"></button>
+                  <button type="button" class="s-dot" data-frame-idx="2" aria-label="Frame 3"></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 04: ARES Jezero -->
+            <article class="tile tile-light project-tile kinetic-tile reveal-item" data-project-id="jezero" data-spotlight="true">
+              <div class="tile-top mono-micro">
+                <span>04 · NASA SPACE APPS ’26</span>
+                <span>ARES-OCTANT</span>
+              </div>
+              <div class="tile-mid">
+                <h3 class="project-serif">Ares Jezero</h3>
+                <p class="project-desc">
+                  3D Martian EVA navigation &amp; telemetry platform on MOLA/HiRISE DEMs with PLSS
+                  walkback limits and visor HUD.
+                </p>
+              </div>
+              <div class="tile-bottom mono-micro project-tile-foot">
+                <span>THREE.JS · WEBGL · TYPESCRIPT · GIS</span>
+                <button type="button" class="work-open-btn" data-preview-project="jezero" data-cursor="INSPECT">
+                  INSPECT →
+                </button>
+              </div>
+            </article>
+
+            <div
+              class="tile tile-specimen kinetic-tile reveal-item"
+              data-specimen-project="jezero"
+              data-tilt="true"
+            >
+              <span class="reg-corner rc-tl"></span><span class="reg-corner rc-tr"></span>
+              <span class="reg-corner rc-bl"></span><span class="reg-corner rc-br"></span>
+              <button
+                type="button"
+                class="specimen-trigger project-media-trigger"
+                data-preview-project="jezero"
+                data-cursor="SCRUB / OPEN"
+                aria-label="Inspect Ares Jezero screenshots"
+              >
+                <figure class="specimen-figure">
+                  <img
+                    src="src/assets/images/ares-real.png"
+                    alt="ARES-OCTANT 3D Martian Jezero Crater traverse telemetry and expedition HUD"
+                    loading="lazy"
+                    data-parallax-img="true"
+                  />
+                  <span class="specimen-scanline" aria-hidden="true"></span>
+                </figure>
+              </button>
+              <div class="specimen-foot mono-micro">
+                <span class="specimen-label" data-specimen-caption>01/03 · 3D TRAVERSE &amp; SLOPE HUD</span>
+                <div class="specimen-dots" role="tablist" aria-label="Ares Jezero screenshots">
+                  <button type="button" class="s-dot is-active" data-frame-idx="0" aria-label="Frame 1"></button>
+                  <button type="button" class="s-dot" data-frame-idx="1" aria-label="Frame 2"></button>
+                  <button type="button" class="s-dot" data-frame-idx="2" aria-label="Frame 3"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 06 — 16×16 PRACTICE (Discipline Cards + 8×8 Interactive Matrix)
+           ================================================================== -->
+      <section id="about" class="resolution-section" data-sector="06 — PRACTICE" aria-labelledby="practice-heading">
+        <div class="swiss-plate-wrap">
+          <div class="practice-layout">
+            <div class="practice-col-left">
+              <div class="tile tile-light tile-header reveal-item">
+                <div class="tile-top mono-micro">
+                  <span>16 × 16 — STACK &amp; PRACTICE</span>
+                  <span>04</span>
+                </div>
+                <div class="tile-bottom">
+                  <h2 id="practice-heading" class="display-xl wipe-target">PRACTICE</h2>
+                  <p class="tile-lead">
+                    Hover a discipline or matrix cell to inspect tools and systems.
+                  </p>
+                </div>
+              </div>
+
+              <div class="discipline-stack">
+                <article class="tile tile-dark discipline-card reveal-item" data-discipline="ai" tabindex="0">
+                  <span class="mono-micro disc-idx">01</span>
+                  <h3 class="disc-title">OFFLINE AI &amp; LOCAL RAG</h3>
+                  <p class="disc-body">
+                    Local LLM orchestration, vector indexing, and curriculum-grounded retrieval.
+                  </p>
+                  <p class="mono-micro disc-stack">OLLAMA · PYTHON · RAG · CHROMADB · GEMMA</p>
+                </article>
+
+                <article class="tile tile-light discipline-card reveal-item" data-discipline="sec" tabindex="0">
+                  <span class="mono-micro disc-idx">02</span>
+                  <h3 class="disc-title">OSINT &amp; CYBERSECURITY</h3>
+                  <p class="disc-body">
+                    Entity extraction, automated recon runners, log triage, and hash provenance.
+                  </p>
+                  <p class="mono-micro disc-stack">SPACY · NMAP · BURP SUITE · SHA-256 · LINUX</p>
+                </article>
+
+                <article class="tile tile-dark discipline-card reveal-item" data-discipline="web" tabindex="0">
+                  <span class="mono-micro disc-idx">03</span>
+                  <h3 class="disc-title">FULL-STACK &amp; 3D WEBGL</h3>
+                  <p class="disc-body">
+                    Async FastAPI services, Redis Streams, PostGIS, and real-time Three.js / GLSL.
+                  </p>
+                  <p class="mono-micro disc-stack">FASTAPI · NEXT.JS · THREE.JS · REDIS · POSTGIS</p>
+                </article>
+
+                <article class="tile tile-light discipline-card reveal-item" data-discipline="sys" tabindex="0">
+                  <span class="mono-micro disc-idx">04</span>
+                  <h3 class="disc-title">SYSTEMS &amp; EDGE</h3>
+                  <p class="disc-body">
+                    Containerized deployments, 10 Hz mobile telemetry, and Arduino prototyping.
+                  </p>
+                  <p class="mono-micro disc-stack">DOCKER · EXPO · SQLITE · ARDUINO · PYTEST</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- 8×8 Architectural Checkerboard Matrix + Live Readout -->
+            <div class="practice-col-right reveal-item">
+              <div class="checkerboard-matrix" id="checkerboard-matrix" aria-label="Skill instrument matrix">
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Local model serving & quantization · Nova Edu"><span class="cb-tag">01 AI</span></div>
+                <div class="cb-cell cb-b" data-cat="ai" data-note="Local model runtime on port 11434 · Nova Edu & Overwatch"><span>OLLAMA</span></div>
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Local embedding vector store · Offline textbook RAG"><span>CHROMADB</span></div>
+                <div class="cb-cell cb-b" data-cat="ai" data-note="Lightweight edge LLM · Runs offline on consumer laptops"><span>GEMMA 3</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Offensive security & reconnaissance workflows · Overwatch"><span class="cb-tag">02 SEC</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="NLP Named Entity Recognition for threat logs · Overwatch"><span>SPACY NER</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Fast port discovery & service enumeration · Overwatch"><span>NMAP</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="Web security proxy & payload auditing · CTF & DPCH"><span>BURP SUITE</span></div>
+
+                <div class="cb-cell cb-b" data-cat="ai" data-note="Core backend & ML pipelines · Nova, Overwatch & Flux"><span>PYTHON</span></div>
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Zero-cloud retrieval over FBISE textbooks · Nova Edu"><span>LOCAL RAG</span></div>
+                <div class="cb-cell cb-b" data-cat="ai" data-note="Reasoning model option inside Nova Neural Core"><span>DEEPSEEK</span></div>
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Fast local instruction model · Nova AI Assistant"><span>MISTRAL</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="Subfinder & Sherlock multi-platform recon · Overwatch"><span>OSINT</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Tamper-evident Evidence Vault hashing · Overwatch"><span>SHA-256</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="FFT / ELA / provenance inspection · DeepTrace & CTF"><span>FORENSICS</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Daily systems & security environment"><span>LINUX</span></div>
+
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Strict schema validation across APIs · Overwatch & Flux"><span>PYDANTIC</span></div>
+                <div class="cb-cell cb-b" data-cat="ai" data-note="Real-time Server-Sent Events streaming · Overwatch & Flux"><span>SSE STREAM</span></div>
+                <div class="cb-cell cb-a" data-cat="ai" data-note="Zero-install portable school lab bundle · Nova Edu"><span>USB DEPLOY</span></div>
+                <div class="cb-cell cb-b" data-cat="ai" data-note="FBISE Bloom’s taxonomy exam paper generator · Nova Edu"><span>TOS ENGINE</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Force-directed entity correlation graph · Overwatch"><span>GRAPH NER</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="Encrypted intel archive & triage · Overwatch"><span>VAULT</span></div>
+                <div class="cb-cell cb-a" data-cat="sec" data-note="Network telemetry & lateral movement triage · DPCH"><span>TRIAGE</span></div>
+                <div class="cb-cell cb-b" data-cat="sec" data-note="Structured threat intelligence extraction · Overwatch"><span>THREAT INTEL</span></div>
+
+                <div class="cb-cell cb-b" data-cat="web" data-note="High-throughput APIs & WebGL interfaces"><span class="cb-tag">03 WEB</span></div>
+                <div class="cb-cell cb-a" data-cat="web" data-note="Async Python API gateway · Flux & Overwatch"><span>FASTAPI</span></div>
+                <div class="cb-cell cb-b" data-cat="web" data-note="App framework · Nova Edu & Overwatch"><span>NEXT.JS</span></div>
+                <div class="cb-cell cb-a" data-cat="web" data-note="3D WebGL terrain & entity graphs · ARES & Overwatch"><span>THREE.JS</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="Edge sensors, containers, and field reliability"><span class="cb-tag">04 EDGE</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Multi-service container orchestration · Flux"><span>DOCKER</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="Mobile patrol telemetry client · Flux Patrol"><span>EXPO SDK</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Embedded hardware prototyping & sensors"><span>ARDUINO</span></div>
+
+                <div class="cb-cell cb-a" data-cat="web" data-note="Type-safe frontend engineering · All web apps"><span>TYPESCRIPT</span></div>
+                <div class="cb-cell cb-b" data-cat="web" data-note="Hardware-accelerated browser shaders · Portfolio & ARES"><span>WEBGL</span></div>
+                <div class="cb-cell cb-a" data-cat="web" data-note="Multi-spectral GIS & gravitational lensing shaders"><span>GLSL</span></div>
+                <div class="cb-cell cb-b" data-cat="web" data-note="Interactive UI architecture · ARES & Overwatch"><span>REACT 19</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Async SQLAlchemy local persistence · Overwatch"><span>SQLITE</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="Container networking & shell automation"><span>BASH / CLI</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Chunked S3-compatible media ingest · Flux"><span>MINIO S3</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="10 Hz accelerometer 2.0g impact trigger · Flux"><span>10 HZ IMU</span></div>
+
+                <div class="cb-cell cb-b" data-cat="web" data-note="Streams & Pub/Sub event broker · Flux"><span>REDIS</span></div>
+                <div class="cb-cell cb-a" data-cat="web" data-note="Spatial indexing for road hazards · Flux"><span>POSTGIS</span></div>
+                <div class="cb-cell cb-b" data-cat="web" data-note="RFC 7946 municipal GIS exports · Flux"><span>GEOJSON</span></div>
+                <div class="cb-cell cb-a" data-cat="web" data-note="NASA Mars Trek 323K/970K elevation meshes · ARES"><span>MOLA DEM</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="10-meter Great-Circle defect clustering · Flux"><span>HAVERSINE</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Walkback safety & O2 telemetry · ARES-OCTANT"><span>PLSS HUD</span></div>
+                <div class="cb-cell cb-b" data-cat="sys" data-note="115 automated tests passing · Flux CI"><span>PYTEST</span></div>
+                <div class="cb-cell cb-a" data-cat="sys" data-note="Automated verification & GitHub Actions"><span>CI / CD</span></div>
+              </div>
+              <div class="matrix-readout mono-micro" id="matrix-readout" aria-live="polite">
+                INSTRUMENT MATRIX · HOVER A CELL OR DISCIPLINE TO INSPECT
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 07 — 32×32 PROOF (Diagonally Stepped Milestones)
+           ================================================================== -->
+      <section id="proof" class="resolution-section" data-sector="07 — PROOF" aria-labelledby="proof-heading">
+        <div class="swiss-plate-wrap">
+          <div class="cascade-stage">
+            <div class="tile tile-light tile-header cascade-header reveal-item">
+              <div class="tile-top mono-micro">
+                <span>32 × 32 — RECOGNITION</span>
+                <span>04</span>
+              </div>
+              <div class="tile-bottom">
+                <h2 id="proof-heading" class="display-xl wipe-target">PROOF</h2>
+                <p class="tile-lead">Competition finals and applied research milestones.</p>
+              </div>
+            </div>
+
+            <div class="cascade-steps">
+              <article class="tile tile-dark cascade-card kinetic-tile step-1 reveal-item" data-spotlight="true">
+                <div class="tile-top mono-micro"><span>01</span><span>NATIONAL FINALS</span></div>
+                <div class="tile-bottom">
+                  <h3 class="cascade-serif">Alibaba Cloud AI Hackathon ’26</h3>
+                  <p class="mono-micro cascade-sub">GRAND FINALIST · TEAM LEAD · ISLAMABAD</p>
+                </div>
+              </article>
+
+              <article class="tile tile-light cascade-card kinetic-tile step-2 reveal-item" data-spotlight="true">
+                <div class="tile-top mono-micro"><span>02</span><span>CYBERSECURITY</span></div>
+                <div class="tile-bottom">
+                  <h3 class="cascade-serif">Digital Pakistan Hackathon ’26</h3>
+                  <p class="mono-micro cascade-sub">NATIONAL QUALIFIER · FORENSICS &amp; OSINT</p>
+                </div>
+              </article>
+
+              <article class="tile tile-dark cascade-card kinetic-tile step-3 reveal-item" data-spotlight="true">
+                <div class="tile-top mono-micro"><span>03</span><span>PLANETARY 3D</span></div>
+                <div class="tile-bottom">
+                  <h3 class="cascade-serif">NASA Space Apps ’26</h3>
+                  <p class="mono-micro cascade-sub">TEAM STELLA · ARES-OCTANT MARS</p>
+                </div>
+              </article>
+
+              <article class="tile tile-light cascade-card kinetic-tile step-4 reveal-item" data-spotlight="true">
+                <div class="tile-top mono-micro"><span>04</span><span>PHYSICS RESEARCH</span></div>
+                <div class="tile-bottom">
+                  <h3 class="cascade-serif">CERN Beamline for Schools ’26</h3>
+                  <p class="mono-micro cascade-sub">BUILDER &amp; RESEARCHER · BL4S</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTOR 08 — CONTACT (Architectural Plate)
+           ================================================================== -->
+      <section id="contact" class="resolution-section contact-resolution" data-sector="08 — CONTACT" aria-labelledby="contact-heading">
+        <div class="swiss-plate-wrap">
+          <div class="contact-architectural-grid">
+            <div class="tile tile-dark contact-banner reveal-item">
+              <p class="mono-micro contact-kicker">DIRECT LINE — ISLAMABAD, PK</p>
+              <h2 id="contact-heading" class="contact-huge">
+                <span class="wipe-target">READY TO BUILD.</span>
+                <span class="contact-huge-muted wipe-target">LET’S TALK.</span>
+              </h2>
+            </div>
+
+            <div class="tile tile-portrait reveal-item">
+              <img
+                src="src/assets/images/gilani-seal.png"
+                alt="Calligraphic monogram seal for Syed Abdul Rahman Gilani"
+                class="portrait-seal"
+              />
+              <span class="mono-micro portrait-caption">GILANI · MONOGRAM</span>
+            </div>
+
+            <div class="tile tile-light contact-email-tile reveal-item">
+              <p class="mono-micro tile-kicker-sm">EMAIL</p>
+              <a
+                href="mailto:abdulrahmang5100@gmail.com"
+                class="contact-email-serif"
+                id="contact-email-address"
+              >
+                abdulrahmang5100@gmail.com
+              </a>
+              <div class="contact-tile-btns">
+                <button
+                  type="button"
+                  class="mono-box-btn"
+                  id="copy-email-btn"
+                  data-email="abdulrahmang5100@gmail.com"
+                >
+                  COPY EMAIL
+                </button>
+                <button type="button" class="mono-box-btn" id="toggle-note-btn" aria-expanded="false" aria-controls="contact-note-drawer">
+                  SEND A NOTE
+                </button>
+              </div>
+              <p class="copy-status mono-micro" id="copy-status" role="status" aria-live="polite"></p>
+            </div>
+
+            <a
+              href="https://github.com/lightyagami5100"
+              class="tile tile-light contact-link-tile reveal-item"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="OPEN"
+            >
+              <div class="tile-top mono-micro"><span>01</span><span>↗</span></div>
+              <div class="tile-bottom"><span class="display-lg">GITHUB</span></div>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/search/results/all/?keywords=Syed%20Abdul%20Rahman%20Gilani"
+              class="tile tile-light contact-link-tile reveal-item"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="OPEN"
+            >
+              <div class="tile-top mono-micro"><span>02</span><span>↗</span></div>
+              <div class="tile-bottom"><span class="display-lg">LINKEDIN</span></div>
+            </a>
+
+            <!-- Expandable Direct Note Form -->
+            <div class="tile tile-light contact-form-drawer" id="contact-note-drawer" hidden>
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="contact-name" class="mono-micro">NAME</label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="Your name"
+                      required
+                      aria-describedby="error-name"
+                    />
+                    <p class="field-error" id="error-name" role="alert" hidden></p>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contact-email" class="mono-micro">EMAIL</label>
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="you@company.com"
+                      required
+                      aria-describedby="error-email"
+                    />
+                    <p class="field-error" id="error-email" role="alert" hidden></p>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message" class="mono-micro">MESSAGE</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell me about the AI system, security workflow, or prototype you need."
+                    required
+                    aria-describedby="error-message"
+                  ></textarea>
+                  <p class="field-error" id="error-message" role="alert" hidden></p>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="mono-box-btn mono-box-btn-dark">SEND MESSAGE →</button>
+                </div>
+              </form>
+
+              <div id="form-confirmation" class="form-confirmation" role="status" aria-live="polite" hidden>
+                <h3 class="project-serif">Message Ready.</h3>
+                <p class="confirmation-text" id="confirmation-summary"></p>
+                <div class="confirmation-actions">
+                  <a id="confirmation-mailto" href="mailto:abdulrahmang5100@gmail.com" class="mono-box-btn mono-box-btn-dark">
+                    OPEN IN EMAIL APP ↗
+                  </a>
+                  <button type="button" id="reset-form-btn" class="mono-box-btn">
+                    SEND ANOTHER
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="tile tile-light contact-time-tile">
+              <span class="mono-micro">ISLAMABAD, PAKISTAN</span>
+              <span class="mono-micro" id="local-time-readout">LOCAL TIME · ISB --:--:--</span>
+            </div>
+
+            <div class="tile-grid-window" aria-hidden="true"></div>
+
+            <a href="#top" class="tile tile-dark contact-top-tile" data-scroll-target="top" data-cursor="TOP">
+              <span class="tile-arrow mono-micro">↑</span>
+              <span class="mono-micro">BACK TO TOP</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer mono-micro">
+      <span>© 2026 SYED ABDUL RAHMAN GILANI</span>
+      <span>AI SYSTEMS &amp; CYBERSECURITY</span>
+    </footer>
+
+    <!-- Sector Index Modal (Triggered by Seal Button) -->
+    <div
+      id="sector-map-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="sector-map-title"
+      hidden
+    >
+      <div class="modal-panel sector-map-panel">
+        <div class="modal-header">
+          <span class="mono-micro" id="sector-map-title">SECTOR INDEX</span>
+          <button type="button" class="modal-close" id="sector-map-close" aria-label="Close sector index">
+            ✕
+          </button>
+        </div>
+        <ol class="sector-map-list">
+          <li><a href="#top" data-sector-jump="top"><span class="mono-micro">01</span><span>Core Field</span></a></li>
+          <li><a href="#sector-record" data-sector-jump="sector-record"><span class="mono-micro">02</span><span>Profile &amp; Domains</span></a></li>
+          <li><a href="#the-motto" data-sector-jump="the-motto"><span class="mono-micro">03</span><span>Zero-Cloud Principle</span></a></li>
+          <li><a href="#sector-singularity" data-sector-jump="sector-singularity"><span class="mono-micro">04</span><span>1×1 Kernel</span></a></li>
+          <li><a href="#sector-works" data-sector-jump="sector-works"><span class="mono-micro">05</span><span>8×8 — Works</span></a></li>
+          <li><a href="#about" data-sector-jump="about"><span class="mono-micro">06</span><span>16×16 — Practice</span></a></li>
+          <li><a href="#proof" data-sector-jump="proof"><span class="mono-micro">07</span><span>32×32 — Proof</span></a></li>
+          <li><a href="#contact" data-sector-jump="contact"><span class="mono-micro">08</span><span>Contact</span></a></li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Specimen Preview Lightbox Modal (with Multi-Frame Filmstrip) -->
+    <div
+      id="project-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div class="modal-header-meta">
+            <p class="mono-micro modal-kicker" id="modal-kicker"></p>
+            <span class="mono-micro modal-counter" id="modal-counter" aria-live="polite">01 / 04</span>
+          </div>
+          <div class="modal-header-controls">
+            <button type="button" class="modal-nav-btn" id="modal-prev" aria-label="Previous project">←</button>
+            <button type="button" class="modal-nav-btn" id="modal-next" aria-label="Next project">→</button>
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close preview">✕</button>
+          </div>
+        </div>
+
+        <figure class="modal-media">
+          <img id="modal-image" alt="" referrerpolicy="no-referrer" />
+        </figure>
+        <div class="modal-filmstrip mono-micro" id="modal-filmstrip"></div>
+
+        <div class="modal-body">
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-result" id="modal-result"></p>
+          <dl class="modal-specs" id="modal-specs"></dl>
+          <div class="modal-actions">
+            <a
+              id="modal-link"
+              href="https://github.com/lightyagami5100"
+              class="mono-box-btn mono-box-btn-dark"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span id="modal-link-label">VIEW ON GITHUB</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
